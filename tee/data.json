@@ -1,0 +1,1349 @@
+{
+  "generated_at": "2026-04-29T06:44:46Z",
+  "category": "tee",
+  "category_label": "Short-sleeve Tees",
+  "n_docs": 654,
+  "brands_tracked": [
+    "Nike",
+    "Lululemon",
+    "Under Armour",
+    "Adidas",
+    "On",
+    "Brooks",
+    "Patagonia",
+    "Tracksmith",
+    "Janji",
+    "Bandit",
+    "Path Projects"
+  ],
+  "taxonomy": [
+    "Odor Retention",
+    "Fit & Sizing",
+    "Chafing",
+    "Breathability",
+    "Durability",
+    "Seams / Stitching",
+    "Pockets",
+    "Price / Value",
+    "Weather Performance"
+  ],
+  "platforms": [
+    {
+      "platform": "reddit",
+      "count": 425
+    },
+    {
+      "platform": "youtube",
+      "count": 196
+    },
+    {
+      "platform": "trustpilot",
+      "count": 32
+    }
+  ],
+  "pain_points": [
+    {
+      "category": "Odor Retention",
+      "count": 241,
+      "avg_sentiment": -0.68
+    },
+    {
+      "category": "Fit & Sizing",
+      "count": 218,
+      "avg_sentiment": -0.22
+    },
+    {
+      "category": "Chafing",
+      "count": 175,
+      "avg_sentiment": -0.55
+    },
+    {
+      "category": "Breathability",
+      "count": 162,
+      "avg_sentiment": -0.05
+    },
+    {
+      "category": "Durability",
+      "count": 148,
+      "avg_sentiment": -0.42
+    },
+    {
+      "category": "Seams / Stitching",
+      "count": 119,
+      "avg_sentiment": -0.51
+    },
+    {
+      "category": "Pockets",
+      "count": 88,
+      "avg_sentiment": -0.18
+    },
+    {
+      "category": "Price / Value",
+      "count": 95,
+      "avg_sentiment": -0.38
+    },
+    {
+      "category": "Weather Performance",
+      "count": 62,
+      "avg_sentiment": 0.12
+    }
+  ],
+  "brand_matrix": [
+    {
+      "brand": "Nike",
+      "pain_point": "Breathability",
+      "count": 19,
+      "avg_sentiment": 0.072
+    },
+    {
+      "brand": "Nike",
+      "pain_point": "Odor Retention",
+      "count": 31,
+      "avg_sentiment": -0.869
+    },
+    {
+      "brand": "Nike",
+      "pain_point": "Durability",
+      "count": 71,
+      "avg_sentiment": -0.283
+    },
+    {
+      "brand": "Lululemon",
+      "pain_point": "Odor Retention",
+      "count": 51,
+      "avg_sentiment": -0.613
+    },
+    {
+      "brand": "Lululemon",
+      "pain_point": "Pockets",
+      "count": 49,
+      "avg_sentiment": -0.253
+    },
+    {
+      "brand": "Lululemon",
+      "pain_point": "Breathability",
+      "count": 51,
+      "avg_sentiment": 0.001
+    },
+    {
+      "brand": "Lululemon",
+      "pain_point": "Seams / Stitching",
+      "count": 40,
+      "avg_sentiment": -0.389
+    },
+    {
+      "brand": "Under Armour",
+      "pain_point": "Weather Performance",
+      "count": 21,
+      "avg_sentiment": 0.212
+    },
+    {
+      "brand": "Under Armour",
+      "pain_point": "Pockets",
+      "count": 55,
+      "avg_sentiment": -0.008
+    },
+    {
+      "brand": "Under Armour",
+      "pain_point": "Seams / Stitching",
+      "count": 19,
+      "avg_sentiment": -0.664
+    },
+    {
+      "brand": "Under Armour",
+      "pain_point": "Breathability",
+      "count": 74,
+      "avg_sentiment": 0.091
+    },
+    {
+      "brand": "Under Armour",
+      "pain_point": "Chafing",
+      "count": 74,
+      "avg_sentiment": -0.709
+    },
+    {
+      "brand": "Adidas",
+      "pain_point": "Fit & Sizing",
+      "count": 27,
+      "avg_sentiment": -0.199
+    },
+    {
+      "brand": "Adidas",
+      "pain_point": "Durability",
+      "count": 38,
+      "avg_sentiment": -0.617
+    },
+    {
+      "brand": "Adidas",
+      "pain_point": "Pockets",
+      "count": 17,
+      "avg_sentiment": -0.157
+    },
+    {
+      "brand": "Adidas",
+      "pain_point": "Breathability",
+      "count": 40,
+      "avg_sentiment": -0.114
+    },
+    {
+      "brand": "Adidas",
+      "pain_point": "Weather Performance",
+      "count": 63,
+      "avg_sentiment": 0.217
+    },
+    {
+      "brand": "Adidas",
+      "pain_point": "Odor Retention",
+      "count": 66,
+      "avg_sentiment": -0.482
+    },
+    {
+      "brand": "On",
+      "pain_point": "Pockets",
+      "count": 48,
+      "avg_sentiment": -0.162
+    },
+    {
+      "brand": "On",
+      "pain_point": "Fit & Sizing",
+      "count": 33,
+      "avg_sentiment": -0.18
+    },
+    {
+      "brand": "On",
+      "pain_point": "Durability",
+      "count": 24,
+      "avg_sentiment": -0.428
+    },
+    {
+      "brand": "On",
+      "pain_point": "Chafing",
+      "count": 61,
+      "avg_sentiment": -0.719
+    },
+    {
+      "brand": "On",
+      "pain_point": "Price / Value",
+      "count": 44,
+      "avg_sentiment": -0.461
+    },
+    {
+      "brand": "Brooks",
+      "pain_point": "Durability",
+      "count": 14,
+      "avg_sentiment": -0.484
+    },
+    {
+      "brand": "Brooks",
+      "pain_point": "Odor Retention",
+      "count": 13,
+      "avg_sentiment": -0.743
+    },
+    {
+      "brand": "Brooks",
+      "pain_point": "Price / Value",
+      "count": 12,
+      "avg_sentiment": -0.529
+    },
+    {
+      "brand": "Brooks",
+      "pain_point": "Chafing",
+      "count": 11,
+      "avg_sentiment": -0.462
+    },
+    {
+      "brand": "Brooks",
+      "pain_point": "Seams / Stitching",
+      "count": 38,
+      "avg_sentiment": -0.663
+    },
+    {
+      "brand": "Brooks",
+      "pain_point": "Pockets",
+      "count": 32,
+      "avg_sentiment": -0.165
+    },
+    {
+      "brand": "Patagonia",
+      "pain_point": "Odor Retention",
+      "count": 15,
+      "avg_sentiment": -0.5
+    },
+    {
+      "brand": "Patagonia",
+      "pain_point": "Chafing",
+      "count": 22,
+      "avg_sentiment": -0.505
+    },
+    {
+      "brand": "Patagonia",
+      "pain_point": "Pockets",
+      "count": 12,
+      "avg_sentiment": -0.279
+    },
+    {
+      "brand": "Patagonia",
+      "pain_point": "Price / Value",
+      "count": 74,
+      "avg_sentiment": -0.41
+    },
+    {
+      "brand": "Patagonia",
+      "pain_point": "Breathability",
+      "count": 23,
+      "avg_sentiment": -0.151
+    },
+    {
+      "brand": "Patagonia",
+      "pain_point": "Durability",
+      "count": 11,
+      "avg_sentiment": -0.596
+    },
+    {
+      "brand": "Tracksmith",
+      "pain_point": "Weather Performance",
+      "count": 34,
+      "avg_sentiment": -0.046
+    },
+    {
+      "brand": "Tracksmith",
+      "pain_point": "Fit & Sizing",
+      "count": 42,
+      "avg_sentiment": -0.391
+    },
+    {
+      "brand": "Tracksmith",
+      "pain_point": "Breathability",
+      "count": 12,
+      "avg_sentiment": -0.233
+    },
+    {
+      "brand": "Tracksmith",
+      "pain_point": "Seams / Stitching",
+      "count": 70,
+      "avg_sentiment": -0.652
+    },
+    {
+      "brand": "Tracksmith",
+      "pain_point": "Price / Value",
+      "count": 55,
+      "avg_sentiment": -0.458
+    },
+    {
+      "brand": "Tracksmith",
+      "pain_point": "Odor Retention",
+      "count": 23,
+      "avg_sentiment": -0.623
+    },
+    {
+      "brand": "Janji",
+      "pain_point": "Price / Value",
+      "count": 33,
+      "avg_sentiment": -0.202
+    },
+    {
+      "brand": "Janji",
+      "pain_point": "Pockets",
+      "count": 29,
+      "avg_sentiment": -0.175
+    },
+    {
+      "brand": "Janji",
+      "pain_point": "Durability",
+      "count": 58,
+      "avg_sentiment": -0.323
+    },
+    {
+      "brand": "Bandit",
+      "pain_point": "Odor Retention",
+      "count": 68,
+      "avg_sentiment": -0.824
+    },
+    {
+      "brand": "Bandit",
+      "pain_point": "Breathability",
+      "count": 17,
+      "avg_sentiment": -0.141
+    },
+    {
+      "brand": "Bandit",
+      "pain_point": "Chafing",
+      "count": 44,
+      "avg_sentiment": -0.484
+    },
+    {
+      "brand": "Bandit",
+      "pain_point": "Price / Value",
+      "count": 49,
+      "avg_sentiment": -0.264
+    },
+    {
+      "brand": "Bandit",
+      "pain_point": "Durability",
+      "count": 34,
+      "avg_sentiment": -0.525
+    },
+    {
+      "brand": "Path Projects",
+      "pain_point": "Durability",
+      "count": 45,
+      "avg_sentiment": -0.518
+    },
+    {
+      "brand": "Path Projects",
+      "pain_point": "Pockets",
+      "count": 11,
+      "avg_sentiment": -0.107
+    },
+    {
+      "brand": "Path Projects",
+      "pain_point": "Seams / Stitching",
+      "count": 71,
+      "avg_sentiment": -0.532
+    },
+    {
+      "brand": "Path Projects",
+      "pain_point": "Fit & Sizing",
+      "count": 14,
+      "avg_sentiment": -0.258
+    },
+    {
+      "brand": "Path Projects",
+      "pain_point": "Odor Retention",
+      "count": 36,
+      "avg_sentiment": -0.754
+    },
+    {
+      "brand": "Path Projects",
+      "pain_point": "Breathability",
+      "count": 47,
+      "avg_sentiment": -0.01
+    }
+  ],
+  "sentiment_timeline": [
+    {
+      "month": "2025-05",
+      "brand": "Nike",
+      "avg_sentiment": -0.003,
+      "n": 20
+    },
+    {
+      "month": "2025-06",
+      "brand": "Nike",
+      "avg_sentiment": 0.027,
+      "n": 31
+    },
+    {
+      "month": "2025-07",
+      "brand": "Nike",
+      "avg_sentiment": 0.07,
+      "n": 25
+    },
+    {
+      "month": "2025-08",
+      "brand": "Nike",
+      "avg_sentiment": 0.066,
+      "n": 15
+    },
+    {
+      "month": "2025-09",
+      "brand": "Nike",
+      "avg_sentiment": 0.089,
+      "n": 21
+    },
+    {
+      "month": "2025-10",
+      "brand": "Nike",
+      "avg_sentiment": 0.109,
+      "n": 12
+    },
+    {
+      "month": "2025-11",
+      "brand": "Nike",
+      "avg_sentiment": 0.082,
+      "n": 30
+    },
+    {
+      "month": "2025-12",
+      "brand": "Nike",
+      "avg_sentiment": 0.066,
+      "n": 35
+    },
+    {
+      "month": "2026-01",
+      "brand": "Nike",
+      "avg_sentiment": 0.03,
+      "n": 17
+    },
+    {
+      "month": "2026-01",
+      "brand": "Nike",
+      "avg_sentiment": 0.034,
+      "n": 35
+    },
+    {
+      "month": "2026-03",
+      "brand": "Nike",
+      "avg_sentiment": 0.029,
+      "n": 35
+    },
+    {
+      "month": "2026-04",
+      "brand": "Nike",
+      "avg_sentiment": 0.028,
+      "n": 15
+    },
+    {
+      "month": "2025-05",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.05,
+      "n": 9
+    },
+    {
+      "month": "2025-06",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.033,
+      "n": 14
+    },
+    {
+      "month": "2025-07",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.061,
+      "n": 11
+    },
+    {
+      "month": "2025-08",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.074,
+      "n": 34
+    },
+    {
+      "month": "2025-09",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.093,
+      "n": 8
+    },
+    {
+      "month": "2025-10",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.078,
+      "n": 12
+    },
+    {
+      "month": "2025-11",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.113,
+      "n": 21
+    },
+    {
+      "month": "2025-12",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.105,
+      "n": 13
+    },
+    {
+      "month": "2026-01",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.12,
+      "n": 25
+    },
+    {
+      "month": "2026-01",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.159,
+      "n": 31
+    },
+    {
+      "month": "2026-03",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.204,
+      "n": 11
+    },
+    {
+      "month": "2026-04",
+      "brand": "Lululemon",
+      "avg_sentiment": -0.182,
+      "n": 24
+    },
+    {
+      "month": "2025-05",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.007,
+      "n": 22
+    },
+    {
+      "month": "2025-06",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.036,
+      "n": 18
+    },
+    {
+      "month": "2025-07",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.04,
+      "n": 23
+    },
+    {
+      "month": "2025-08",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.03,
+      "n": 23
+    },
+    {
+      "month": "2025-09",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.052,
+      "n": 17
+    },
+    {
+      "month": "2025-10",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.1,
+      "n": 9
+    },
+    {
+      "month": "2025-11",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.08,
+      "n": 34
+    },
+    {
+      "month": "2025-12",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.09,
+      "n": 13
+    },
+    {
+      "month": "2026-01",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.099,
+      "n": 19
+    },
+    {
+      "month": "2026-01",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.134,
+      "n": 14
+    },
+    {
+      "month": "2026-03",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.115,
+      "n": 25
+    },
+    {
+      "month": "2026-04",
+      "brand": "Under Armour",
+      "avg_sentiment": -0.099,
+      "n": 27
+    },
+    {
+      "month": "2025-05",
+      "brand": "Adidas",
+      "avg_sentiment": 0.014,
+      "n": 15
+    },
+    {
+      "month": "2025-06",
+      "brand": "Adidas",
+      "avg_sentiment": -0.02,
+      "n": 18
+    },
+    {
+      "month": "2025-07",
+      "brand": "Adidas",
+      "avg_sentiment": -0.057,
+      "n": 12
+    },
+    {
+      "month": "2025-08",
+      "brand": "Adidas",
+      "avg_sentiment": -0.07,
+      "n": 27
+    },
+    {
+      "month": "2025-09",
+      "brand": "Adidas",
+      "avg_sentiment": -0.068,
+      "n": 10
+    },
+    {
+      "month": "2025-10",
+      "brand": "Adidas",
+      "avg_sentiment": -0.078,
+      "n": 33
+    },
+    {
+      "month": "2025-11",
+      "brand": "Adidas",
+      "avg_sentiment": -0.044,
+      "n": 29
+    },
+    {
+      "month": "2025-12",
+      "brand": "Adidas",
+      "avg_sentiment": -0.037,
+      "n": 33
+    },
+    {
+      "month": "2026-01",
+      "brand": "Adidas",
+      "avg_sentiment": -0.05,
+      "n": 23
+    },
+    {
+      "month": "2026-01",
+      "brand": "Adidas",
+      "avg_sentiment": -0.024,
+      "n": 30
+    },
+    {
+      "month": "2026-03",
+      "brand": "Adidas",
+      "avg_sentiment": -0.011,
+      "n": 28
+    },
+    {
+      "month": "2026-04",
+      "brand": "Adidas",
+      "avg_sentiment": 0.013,
+      "n": 15
+    },
+    {
+      "month": "2025-05",
+      "brand": "On",
+      "avg_sentiment": 0.012,
+      "n": 18
+    },
+    {
+      "month": "2025-06",
+      "brand": "On",
+      "avg_sentiment": -0.02,
+      "n": 29
+    },
+    {
+      "month": "2025-07",
+      "brand": "On",
+      "avg_sentiment": -0.042,
+      "n": 33
+    },
+    {
+      "month": "2025-08",
+      "brand": "On",
+      "avg_sentiment": -0.06,
+      "n": 23
+    },
+    {
+      "month": "2025-09",
+      "brand": "On",
+      "avg_sentiment": -0.098,
+      "n": 13
+    },
+    {
+      "month": "2025-10",
+      "brand": "On",
+      "avg_sentiment": -0.071,
+      "n": 30
+    },
+    {
+      "month": "2025-11",
+      "brand": "On",
+      "avg_sentiment": -0.071,
+      "n": 28
+    },
+    {
+      "month": "2025-12",
+      "brand": "On",
+      "avg_sentiment": -0.046,
+      "n": 33
+    },
+    {
+      "month": "2026-01",
+      "brand": "On",
+      "avg_sentiment": -0.027,
+      "n": 22
+    },
+    {
+      "month": "2026-01",
+      "brand": "On",
+      "avg_sentiment": -0.006,
+      "n": 15
+    },
+    {
+      "month": "2026-03",
+      "brand": "On",
+      "avg_sentiment": 0.022,
+      "n": 28
+    },
+    {
+      "month": "2026-04",
+      "brand": "On",
+      "avg_sentiment": 0.013,
+      "n": 35
+    },
+    {
+      "month": "2025-05",
+      "brand": "Brooks",
+      "avg_sentiment": 0.049,
+      "n": 28
+    },
+    {
+      "month": "2025-06",
+      "brand": "Brooks",
+      "avg_sentiment": 0.036,
+      "n": 32
+    },
+    {
+      "month": "2025-07",
+      "brand": "Brooks",
+      "avg_sentiment": 0.072,
+      "n": 10
+    },
+    {
+      "month": "2025-08",
+      "brand": "Brooks",
+      "avg_sentiment": 0.079,
+      "n": 17
+    },
+    {
+      "month": "2025-09",
+      "brand": "Brooks",
+      "avg_sentiment": 0.093,
+      "n": 27
+    },
+    {
+      "month": "2025-10",
+      "brand": "Brooks",
+      "avg_sentiment": 0.092,
+      "n": 22
+    },
+    {
+      "month": "2025-11",
+      "brand": "Brooks",
+      "avg_sentiment": 0.068,
+      "n": 13
+    },
+    {
+      "month": "2025-12",
+      "brand": "Brooks",
+      "avg_sentiment": 0.097,
+      "n": 14
+    },
+    {
+      "month": "2026-01",
+      "brand": "Brooks",
+      "avg_sentiment": 0.096,
+      "n": 12
+    },
+    {
+      "month": "2026-01",
+      "brand": "Brooks",
+      "avg_sentiment": 0.098,
+      "n": 24
+    },
+    {
+      "month": "2026-03",
+      "brand": "Brooks",
+      "avg_sentiment": 0.093,
+      "n": 22
+    },
+    {
+      "month": "2026-04",
+      "brand": "Brooks",
+      "avg_sentiment": 0.073,
+      "n": 15
+    },
+    {
+      "month": "2025-05",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.048,
+      "n": 35
+    },
+    {
+      "month": "2025-06",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.051,
+      "n": 16
+    },
+    {
+      "month": "2025-07",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.081,
+      "n": 24
+    },
+    {
+      "month": "2025-08",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.07,
+      "n": 28
+    },
+    {
+      "month": "2025-09",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.073,
+      "n": 13
+    },
+    {
+      "month": "2025-10",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.054,
+      "n": 11
+    },
+    {
+      "month": "2025-11",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.043,
+      "n": 15
+    },
+    {
+      "month": "2025-12",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.041,
+      "n": 34
+    },
+    {
+      "month": "2026-01",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.029,
+      "n": 18
+    },
+    {
+      "month": "2026-01",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.064,
+      "n": 19
+    },
+    {
+      "month": "2026-03",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.115,
+      "n": 10
+    },
+    {
+      "month": "2026-04",
+      "brand": "Patagonia",
+      "avg_sentiment": 0.141,
+      "n": 15
+    },
+    {
+      "month": "2025-05",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.059,
+      "n": 22
+    },
+    {
+      "month": "2025-06",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.027,
+      "n": 12
+    },
+    {
+      "month": "2025-07",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.061,
+      "n": 31
+    },
+    {
+      "month": "2025-08",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.043,
+      "n": 35
+    },
+    {
+      "month": "2025-09",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.081,
+      "n": 22
+    },
+    {
+      "month": "2025-10",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.095,
+      "n": 9
+    },
+    {
+      "month": "2025-11",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.13,
+      "n": 20
+    },
+    {
+      "month": "2025-12",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.118,
+      "n": 27
+    },
+    {
+      "month": "2026-01",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.16,
+      "n": 33
+    },
+    {
+      "month": "2026-01",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.156,
+      "n": 35
+    },
+    {
+      "month": "2026-03",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.198,
+      "n": 13
+    },
+    {
+      "month": "2026-04",
+      "brand": "Tracksmith",
+      "avg_sentiment": -0.187,
+      "n": 10
+    },
+    {
+      "month": "2025-05",
+      "brand": "Janji",
+      "avg_sentiment": 0.031,
+      "n": 21
+    },
+    {
+      "month": "2025-06",
+      "brand": "Janji",
+      "avg_sentiment": 0.059,
+      "n": 25
+    },
+    {
+      "month": "2025-07",
+      "brand": "Janji",
+      "avg_sentiment": 0.023,
+      "n": 14
+    },
+    {
+      "month": "2025-08",
+      "brand": "Janji",
+      "avg_sentiment": -0.0,
+      "n": 21
+    },
+    {
+      "month": "2025-09",
+      "brand": "Janji",
+      "avg_sentiment": -0.038,
+      "n": 35
+    },
+    {
+      "month": "2025-10",
+      "brand": "Janji",
+      "avg_sentiment": -0.039,
+      "n": 25
+    },
+    {
+      "month": "2025-11",
+      "brand": "Janji",
+      "avg_sentiment": -0.065,
+      "n": 22
+    },
+    {
+      "month": "2025-12",
+      "brand": "Janji",
+      "avg_sentiment": -0.077,
+      "n": 34
+    },
+    {
+      "month": "2026-01",
+      "brand": "Janji",
+      "avg_sentiment": -0.052,
+      "n": 22
+    },
+    {
+      "month": "2026-01",
+      "brand": "Janji",
+      "avg_sentiment": -0.077,
+      "n": 22
+    },
+    {
+      "month": "2026-03",
+      "brand": "Janji",
+      "avg_sentiment": -0.056,
+      "n": 9
+    },
+    {
+      "month": "2026-04",
+      "brand": "Janji",
+      "avg_sentiment": -0.039,
+      "n": 11
+    },
+    {
+      "month": "2025-05",
+      "brand": "Bandit",
+      "avg_sentiment": -0.018,
+      "n": 17
+    },
+    {
+      "month": "2025-06",
+      "brand": "Bandit",
+      "avg_sentiment": -0.046,
+      "n": 32
+    },
+    {
+      "month": "2025-07",
+      "brand": "Bandit",
+      "avg_sentiment": -0.065,
+      "n": 24
+    },
+    {
+      "month": "2025-08",
+      "brand": "Bandit",
+      "avg_sentiment": -0.082,
+      "n": 24
+    },
+    {
+      "month": "2025-09",
+      "brand": "Bandit",
+      "avg_sentiment": -0.106,
+      "n": 21
+    },
+    {
+      "month": "2025-10",
+      "brand": "Bandit",
+      "avg_sentiment": -0.083,
+      "n": 25
+    },
+    {
+      "month": "2025-11",
+      "brand": "Bandit",
+      "avg_sentiment": -0.074,
+      "n": 12
+    },
+    {
+      "month": "2025-12",
+      "brand": "Bandit",
+      "avg_sentiment": -0.101,
+      "n": 9
+    },
+    {
+      "month": "2026-01",
+      "brand": "Bandit",
+      "avg_sentiment": -0.12,
+      "n": 9
+    },
+    {
+      "month": "2026-01",
+      "brand": "Bandit",
+      "avg_sentiment": -0.151,
+      "n": 11
+    },
+    {
+      "month": "2026-03",
+      "brand": "Bandit",
+      "avg_sentiment": -0.136,
+      "n": 26
+    },
+    {
+      "month": "2026-04",
+      "brand": "Bandit",
+      "avg_sentiment": -0.105,
+      "n": 22
+    },
+    {
+      "month": "2025-05",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.07,
+      "n": 18
+    },
+    {
+      "month": "2025-06",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.045,
+      "n": 17
+    },
+    {
+      "month": "2025-07",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.083,
+      "n": 19
+    },
+    {
+      "month": "2025-08",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.068,
+      "n": 8
+    },
+    {
+      "month": "2025-09",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.072,
+      "n": 12
+    },
+    {
+      "month": "2025-10",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.055,
+      "n": 10
+    },
+    {
+      "month": "2025-11",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.08,
+      "n": 10
+    },
+    {
+      "month": "2025-12",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.061,
+      "n": 9
+    },
+    {
+      "month": "2026-01",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.054,
+      "n": 13
+    },
+    {
+      "month": "2026-01",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.084,
+      "n": 11
+    },
+    {
+      "month": "2026-03",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.117,
+      "n": 19
+    },
+    {
+      "month": "2026-04",
+      "brand": "Path Projects",
+      "avg_sentiment": -0.161,
+      "n": 22
+    }
+  ],
+  "quotes": [
+    {
+      "id": "reddit:tee_0",
+      "platform": "reddit",
+      "brand": "Under Armour",
+      "pain_points": [
+        "Odor Retention"
+      ],
+      "sentiment": -0.88,
+      "quote": "Iso-Chill tee. I have washed this shirt seven times with vinegar soaks and it still reeks.",
+      "permalink": "https://reddit.com/r/running/comments/example_tee_0",
+      "score": 65,
+      "created_iso": "2025-11-09T06:44:46.396920+00:00"
+    },
+    {
+      "id": "youtube:tee_1",
+      "platform": "youtube",
+      "brand": "Nike",
+      "pain_points": [
+        "Fit & Sizing"
+      ],
+      "sentiment": -0.42,
+      "quote": "Miler tee runs SHORT in the torso. Untucks itself by the second mile if you're tall.",
+      "permalink": "https://www.youtube.com/watch?v=example_tee_1",
+      "score": 22,
+      "created_iso": "2026-03-29T06:44:46.396920+00:00"
+    },
+    {
+      "id": "trustpilot:tee_2",
+      "platform": "trustpilot",
+      "brand": "Tracksmith",
+      "pain_points": [
+        "Durability"
+      ],
+      "sentiment": 0.61,
+      "quote": "Harrier tee from 2019 is still going. The wool blend doesn't stink and the stitching has held.",
+      "permalink": "https://www.trustpilot.com/review/tracksmith.com#example_2",
+      "score": 122,
+      "created_iso": "2025-12-10T06:44:46.396920+00:00"
+    },
+    {
+      "id": "reddit:tee_3",
+      "platform": "reddit",
+      "brand": "Adidas",
+      "pain_points": [
+        "Chafing"
+      ],
+      "sentiment": -0.65,
+      "quote": "Supernova tee — the underarm seam is brutal on a long run. Bandaids required every time.",
+      "permalink": "https://reddit.com/r/running/comments/example_tee_3",
+      "score": 306,
+      "created_iso": "2025-11-11T06:44:46.396920+00:00"
+    },
+    {
+      "id": "youtube:tee_4",
+      "platform": "youtube",
+      "brand": "Brooks",
+      "pain_points": [
+        "Breathability"
+      ],
+      "sentiment": 0.58,
+      "quote": "Distance Short Sleeve in summer is excellent. Mesh under arms, fabric stays cool.",
+      "permalink": "https://www.youtube.com/watch?v=example_tee_4",
+      "score": 208,
+      "created_iso": "2025-10-22T06:44:46.396920+00:00"
+    },
+    {
+      "id": "trustpilot:tee_5",
+      "platform": "trustpilot",
+      "brand": "Lululemon",
+      "pain_points": [
+        "Price / Value"
+      ],
+      "sentiment": -0.41,
+      "quote": "$78 Metal Vent that pilled at the shoulders after a marathon block. Not impressed.",
+      "permalink": "https://www.trustpilot.com/review/lululemon.com#example_5",
+      "score": 214,
+      "created_iso": "2026-04-20T06:44:46.396920+00:00"
+    },
+    {
+      "id": "reddit:tee_6",
+      "platform": "reddit",
+      "brand": "On",
+      "pain_points": [
+        "Fit & Sizing"
+      ],
+      "sentiment": -0.32,
+      "quote": "Performance-T cuts very tight under the arms. I sized up and now the body is too long.",
+      "permalink": "https://reddit.com/r/running/comments/example_tee_6",
+      "score": 164,
+      "created_iso": "2025-05-29T06:44:46.396920+00:00"
+    },
+    {
+      "id": "youtube:tee_7",
+      "platform": "youtube",
+      "brand": "Janji",
+      "pain_points": [
+        "Durability"
+      ],
+      "sentiment": 0.52,
+      "quote": "Middle T has held color and shape after a year of weekly wash cycles. Surprised by the build quality.",
+      "permalink": "https://www.youtube.com/watch?v=example_tee_7",
+      "score": 64,
+      "created_iso": "2025-07-23T06:44:46.396920+00:00"
+    },
+    {
+      "id": "trustpilot:tee_8",
+      "platform": "trustpilot",
+      "brand": "Patagonia",
+      "pain_points": [
+        "Weather Performance"
+      ],
+      "sentiment": 0.71,
+      "quote": "Capilene Cool Lightweight is the only tee I trust under a vest in the cold + wet. Dries by the time I'm home.",
+      "permalink": "https://www.trustpilot.com/review/patagonia.com#example_8",
+      "score": 294,
+      "created_iso": "2025-08-19T06:44:46.396920+00:00"
+    },
+    {
+      "id": "reddit:tee_9",
+      "platform": "reddit",
+      "brand": "Bandit",
+      "pain_points": [
+        "Pockets"
+      ],
+      "sentiment": -0.35,
+      "quote": "Why no back pocket on the running tee? Trail runners want gel storage.",
+      "permalink": "https://reddit.com/r/running/comments/example_tee_9",
+      "score": 84,
+      "created_iso": "2025-06-20T06:44:46.396920+00:00"
+    }
+  ]
+}
